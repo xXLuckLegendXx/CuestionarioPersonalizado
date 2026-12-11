@@ -1,0 +1,154 @@
+body {
+    background-image: url('../imagenes/R.JPG');
+    background-repeat: no-repeat;
+    background-size: cover;
+
+}
+
+fieldset {
+    width: 800px;
+    padding: 100px;
+    margin: 50px;
+    background-color: rgba(172, 255, 47, 0.5);
+    border: 2px solid black;
+}
+
+.font-display {
+    font-family: "Pipe Fallback", var(--font-unbounded), var(--font-manrope), var(--font-cjk, ui-sans-serif), sans-serif;
+    color: #ffffff;
+    font-size: 50px;
+    margin: 20px;
+    padding: 80px;
+    background-color: 1px solid rgb(255, 0, 0);
+}
+
+h1 {
+    color: #ffffff;
+    font-size: 40px;
+}
+
+.PR1 {
+
+
+    color: rgb(0, 0, 0);
+
+}
+
+.cont {
+    display: flex;
+}
+
+input {
+    font-size: 20px;
+}
+
+.pre {
+    font-size: 30px;
+
+    margin: 100px;
+}
+
+.img {
+    background-image: url('../imagenes/FELT5.jpg');
+    background-size: 1100px;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.font {
+    background-color: rgba(255, 255, 255, 0.5);
+}
+
+.img1 {
+    background-image: url('../imagenes/FELT4.jpg');
+    background-size: 1000px;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.pre1 {
+    font-size: 20px;
+
+    margin: 80px;
+}
+
+.pre2 {
+    font-size: 20px;
+
+    margin: 20px;
+}
+
+.img2 {
+    background-image: url('../imagenes/FELT1.jpg');
+    background-size: 1000px;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.img3 {
+    background-image: url('../imagenes/FELT8S.jpg');
+    background-size: 600px;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.img4 {
+    background-image: url('../imagenes/FELT9.jpg');
+    background-size: 1000px;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.img5 {
+    background-image: url('../imagenes/FELT7.jpg');
+    background-size: 1000px;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.img6 {
+    background-image: url('../imagenes/FELT3.jpg');
+    background-size: 1000px;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.img7 {
+    background-image: url('../imagenes/FELT10.jpg');
+    background-size: 1000px;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.img8 {
+    background-image: url('../imagenes/FELT13.jpg');
+    background-size: 1000px;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.img9 {
+    background-image: url('../imagenes/FELT12.jpg');
+    background-size: 1000px;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.b {
+    width: 100px;
+    margin: 10px;
+    position: relative;
+    left: 500px;
+}
+
+.R {
+    background-image: url('../imagenes/R.jpg');
+    background-size: 1000px;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+.pre3
+{
+    font-size: 20px;
+    margin: 10px;
+}

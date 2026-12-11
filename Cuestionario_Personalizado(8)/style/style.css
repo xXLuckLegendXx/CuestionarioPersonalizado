@@ -1,0 +1,48 @@
+body {
+    background-image: url('../imagenes/R.JPG');
+    background-repeat: no-repeat;
+    background-size: cover;
+
+
+}
+
+.font-display {
+    font-family: "Pipe Fallback", var(--font-unbounded), var(--font-manrope), var(--font-cjk, ui-sans-serif), sans-serif;
+    color: #ffff;
+    font-size: 50px;
+    margin: 20px;
+    padding: 80px;
+    background-color: solid black;
+}
+
+img {
+    width: 100px;
+    margin: 10px;
+
+
+}
+div
+{
+    margin: 100px;
+    padding: 100px;
+    background-color: rgba(0, 0, 0,0.8);
+    border-color: 2px solid gray;
+}
+.Franklin
+
+{
+    color: rgb(0, 204, 0);
+}
+.Trevor
+{
+    color: orange;
+}
+.Michael
+{
+    color: rgb(67, 67, 238);
+}
+.MA
+{
+    font-family: 'Courier New', Courier, monospace;
+    font-size: 20px;
+}

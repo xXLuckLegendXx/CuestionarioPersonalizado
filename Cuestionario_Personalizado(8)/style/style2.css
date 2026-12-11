@@ -1,0 +1,34 @@
+body
+{
+    background-image: url('../imagenes/R.jpg');
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+div
+{
+    color: white;
+    margin: 100px;
+    padding: 100px;
+    background-color: rgba(0, 0, 0,0.8);
+    border: 2px solid gray;
+}
+.b {
+    width: 100px;
+    margin: 10px;
+    position: relative;
+    left: 100px;
+}
+.bfuera
+{
+    width: 50px;
+    margin: 1px;
+    position: relative;
+    left: 100px;
+}
+.bb
+{
+    width: 50px;
+    margin: 1px;
+    position: relative;
+    left:100px;
+}
